@@ -31,7 +31,7 @@ end
 
 local Halcyon = loadHalcyon()
 Halcyon:SetTheme("OLED")
-Halcyon:SetAccent(Color3.fromRGB(215, 25, 32))
+Halcyon:SetAccent(Color3.fromRGB(255, 255, 255))
 Halcyon:SetNotificationDefaults({
     Duration = 5,
     Position = "TopRight",
